@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.6%2B-blue?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Type-CLI%20Project-green" alt="CLI Project">
-  <img src="https://img.shields.io/badge/Level-Beginner-orange" alt="Beginner">
+  <img src="https://img.shields.io/badge/Level-Intermediate-orange" alt="Intermediate">
 </p>
 
 ---
@@ -136,12 +136,37 @@ This project gave me practical experience with lambda functions, mathematical ca
 
 ## 👤 Author
 
-**Rammal Ahmed**
-Dynamics 365 Developer | UI/UX Designer | Graphic Illustrator
-📚 Currently learning AI Data Science and Python Analytics
+# **Rammal Ahmed**
+
+**AI & Data Science Enthusiast** | **Microsoft Dynamics 365 CRM Developer** | **Power Platform** | **UI/UX Designer** | **Graphic Designer & Illustrator**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rammal-ahmed-58184b325)
+[![GitHub](https://img.shields.io/badge/GitHub-Rammal--Ahmed-181717?style=flat&logo=github)](https://github.com/Rammal-Ahmed)
+
+
+<div align="center">
+<p align="center">
+
+  If you found this useful, consider giving it a star ⭐
+  
+  🌱 More projects and practical exercises coming soon
+</p>
+
+**✨ I truly value your feedback and welcome any suggestions for improvement 💬**
+
+**💡 Always open to fresh perspectives, constructive feedback, and new ideas 🤝**
+
+
+## License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details
 
 ---
 
-<p align="center">
-  🌱 More projects and practical exercises coming soon.
-</p>
+*Developed as part of my Python programming practice*
+
+---
+
+**Project Status:** Completed
+
+</div>
