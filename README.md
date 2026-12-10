@@ -10,7 +10,6 @@
   <img src="https://img.shields.io/badge/Level-Intermediate-orange" alt="Intermediate">
 </p>
 
----
 
 ## 📌 Overview
 
@@ -18,7 +17,6 @@ Number Toolkit takes a number from the user and shows its square, its square roo
 
 It combines Python's built-in modules with a lambda function to perform basic operations in a clear and straightforward way. I built it as part of my ongoing Python practice to get comfortable with the `math` and `random` modules, lambda functions and basic input handling.
 
----
 
 ## ✨ Features
 
@@ -29,7 +27,6 @@ It combines Python's built-in modules with a lambda function to perform basic op
 - 🔹 Generates a random integer between 1 and 10
 - 🔹 Handles invalid input without crashing
 
----
 
 ## 🧠 Concepts Covered
 
@@ -42,7 +39,7 @@ It combines Python's built-in modules with a lambda function to perform basic op
 - Python `random` module
 - Formatted strings (f-strings)
 
----
+
 
 ## 🛠️ Technologies Used
 
@@ -52,7 +49,6 @@ It combines Python's built-in modules with a lambda function to perform basic op
 | Modules     | `math`, `random`     |
 | Environment | Command line / Terminal |
 
----
 
 ## 📂 Project Structure
 
@@ -63,7 +59,6 @@ number-toolkit-python/
 └── README.md
 ```
 
----
 
 ## 🚀 How to Run
 
@@ -87,7 +82,7 @@ python number_toolkit.py
 
 > Requires Python 3.6 or later. No external libraries needed.
 
----
+
 
 ## 💻 Sample Output
 
@@ -126,13 +121,11 @@ Invalid input. Please enter a valid number.
 
 > 🎲 The random number will be different each time you run the program.
 
----
 
 ## 🎯 Learning Outcome
 
 This project gave me practical experience with lambda functions, mathematical calculations, conditional logic, built-in Python modules and basic input validation.
 
----
 
 ## 👤 Author
 
@@ -161,11 +154,11 @@ This project gave me practical experience with lambda functions, mathematical ca
 
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details
 
----
+
 
 *Developed as part of my Python programming practice*
 
----
+
 
 **Project Status:** Completed
 
